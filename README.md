@@ -14,11 +14,11 @@ x install folly
 
 ## Code insight
 
-Total: **562,540** lines of code across **2651** files in the top 5 languages.
+Total: **562,542** lines of code across **2651** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 344,836 | 50,345 | 58,010 | 1284 |
+| Cpp | 344,838 | 50,345 | 58,010 | 1284 |
 | CHeader | 167,860 | 89,143 | 36,476 | 1112 |
 | Python | 23,415 | 2,287 | 3,663 | 84 |
 | CMake | 16,433 | 3,339 | 1,663 | 146 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2026.11.23.00` (2026-11-23)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-11-28
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 30,569 · **Forks**: 5,889 · **Open issues**: 1,283 · **Contributors**: 1,002
+- **Stars**: 30,572 · **Forks**: 5,890 · **Open issues**: 1,283 · **Contributors**: 1,002
 
 ## Totals (cumulative)
 
-- **Releases**: 314 · **Merged PRs**: 17 · **Open PRs**: 150 · **Closed issues**: 952 · **Open issues**: 331 · **Commits**: 18814
+- **Releases**: 314 · **Merged PRs**: 17 · **Open PRs**: 150 · **Closed issues**: 952 · **Open issues**: 331 · **Commits**: 18816
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-09-29 | 5 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-08-30 | 10 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-01 | 22 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-03 | 46 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-08 | 97 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-10-30 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-09-30 | 5 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-08-31 | 10 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-02 | 21 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-04 | 46 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-09 | 97 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for folly lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:15:29Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:31:56Z._
