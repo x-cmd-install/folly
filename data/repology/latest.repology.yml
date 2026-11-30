@@ -1,3 +1,15 @@
+- repo: nix_stable_24_05
+  srcname: folly
+  visiblename: folly
+  version: 2024.03.11.00
+  origversion: null
+  status: outdated
+  summary: An open-source C++ library developed and used at Facebook
+  maintainers:
+    - ab@fmap.me
+    - pierre@pierre.is
+  licenses:
+    - Apache-2.0
 - repo: aosc
   srcname: runtime-common/folly
   binname: folly
@@ -10,22 +22,13 @@
     - fallback-mnt-aosc@repology
   categories:
     - libs
-- repo: xrepo
-  srcname: folly
-  visiblename: folly
-  version: 2021.11.01
-  origversion: null
-  status: legacy
-  summary: An open-source C++ library developed and used at Facebook.
-  licenses:
-    - Apache-2.0
 - repo: aur
   srcname: folly
   binname: folly
   visiblename: folly
-  version: 2025.11.24.00
-  origversion: 2025.11.24.00-1
-  status: outdated
+  version: 2026.11.23.00
+  origversion: 2026.11.23.00-1
+  status: newest
   summary: An open-source C++ library developed and used at Facebook
   maintainers:
     - ftiasch@aur
@@ -74,24 +77,6 @@
   categories:
     - Unspecified
 - repo: fedora_39
-  subrepo: release
-  srcname: folly
-  binnames:
-    - folly
-    - folly-devel
-    - folly-docs
-    - folly-debuginfo
-    - folly-debugsource
-  visiblename: folly
-  version: 2023.07.03.00
-  origversion: 2023.07.03.00-2.fc39
-  status: legacy
-  summary: An open-source C++ library developed and used at Facebook
-  licenses:
-    - Apache-2.0
-  categories:
-    - Unspecified
-- repo: fedora_39
   subrepo: updates
   srcname: folly
   binnames:
@@ -104,6 +89,24 @@
   version: 2023.10.16.00
   origversion: 2023.10.16.00-1.fc39
   status: outdated
+  summary: An open-source C++ library developed and used at Facebook
+  licenses:
+    - Apache-2.0
+  categories:
+    - Unspecified
+- repo: fedora_39
+  subrepo: release
+  srcname: folly
+  binnames:
+    - folly
+    - folly-devel
+    - folly-docs
+    - folly-debuginfo
+    - folly-debugsource
+  visiblename: folly
+  version: 2023.07.03.00
+  origversion: 2023.07.03.00-2.fc39
+  status: legacy
   summary: An open-source C++ library developed and used at Facebook
   licenses:
     - Apache-2.0
@@ -180,8 +183,8 @@
   binname: folly
   visiblename: devel/folly
   version: 2026.10.26.00
-  origversion: null
-  status: newest
+  origversion: 2026.10.26.00_1
+  status: outdated
   summary: C++ library developed and used at Facebook
   maintainers:
     - yuri@freebsd.org
@@ -254,7 +257,7 @@
 - repo: homebrew
   srcname: folly
   visiblename: folly
-  version: 2026.10.26.00
+  version: 2026.11.23.00
   origversion: null
   status: newest
   summary: Collection of reusable C++ library artifacts developed at Facebook
@@ -279,13 +282,18 @@
     - Apache-2.0
   categories:
     - dev-cpp
-- repo: xrepo
+- repo: nix_stable_24_11
   srcname: folly
   visiblename: folly
-  version: 2022.02.14
+  version: 2024.11.18.00
   origversion: null
-  status: legacy
-  summary: An open-source C++ library developed and used at Facebook.
+  status: outdated
+  summary: Open-source C++ library developed and used at Facebook
+  maintainers:
+    - ab@fmap.me
+    - pierre@pierre.is
+    - nixpkgs@emily.moe
+    - techknowlogick@gitea.com
   licenses:
     - Apache-2.0
 - repo: liguros_stable
@@ -378,7 +386,7 @@
   visiblename: folly
   version: 2026.10.26.00
   origversion: null
-  status: newest
+  status: outdated
   summary: Open-source C++ library developed and used at Facebook
   maintainers:
     - barracuda156@github
@@ -390,9 +398,9 @@
   srcname: mingw-w64-folly
   binname: mingw-w64-clang-x86_64-folly
   visiblename: mingw-w64-clang-x86_64-folly
-  version: 2026.01.26.00
-  origversion: 2026.01.26.00-2
-  status: outdated
+  version: 2026.11.23.00
+  origversion: 2026.11.23.00-1
+  status: newest
   summary: An open-source C++ library developed and used at Facebook (mingw-w64)
   licenses:
     - spdx:Apache-2.0
@@ -400,9 +408,9 @@
   srcname: mingw-w64-folly
   binname: mingw-w64-clang-aarch64-folly
   visiblename: mingw-w64-clang-aarch64-folly
-  version: 2026.01.26.00
-  origversion: 2026.01.26.00-2
-  status: outdated
+  version: 2026.11.23.00
+  origversion: 2026.11.23.00-1
+  status: newest
   summary: An open-source C++ library developed and used at Facebook (mingw-w64)
   licenses:
     - spdx:Apache-2.0
@@ -410,38 +418,12 @@
   srcname: mingw-w64-folly
   binname: mingw-w64-ucrt-x86_64-folly
   visiblename: mingw-w64-ucrt-x86_64-folly
-  version: 2026.01.26.00
-  origversion: 2026.01.26.00-2
-  status: outdated
+  version: 2026.11.23.00
+  origversion: 2026.11.23.00-1
+  status: newest
   summary: An open-source C++ library developed and used at Facebook (mingw-w64)
   licenses:
     - spdx:Apache-2.0
-- repo: nix_stable_24_05
-  srcname: folly
-  visiblename: folly
-  version: 2024.03.11.00
-  origversion: null
-  status: outdated
-  summary: An open-source C++ library developed and used at Facebook
-  maintainers:
-    - ab@fmap.me
-    - pierre@pierre.is
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_24_11
-  srcname: folly
-  visiblename: folly
-  version: 2024.11.18.00
-  origversion: null
-  status: outdated
-  summary: Open-source C++ library developed and used at Facebook
-  maintainers:
-    - ab@fmap.me
-    - pierre@pierre.is
-    - nixpkgs@emily.moe
-    - techknowlogick@gitea.com
-  licenses:
-    - Apache-2.0
 - repo: nix_stable_25_05
   srcname: folly
   visiblename: folly
@@ -509,6 +491,24 @@
   srcname: folly
   visiblename: folly
   version: 2021.08.02
+  origversion: null
+  status: legacy
+  summary: An open-source C++ library developed and used at Facebook.
+  licenses:
+    - Apache-2.0
+- repo: xrepo
+  srcname: folly
+  visiblename: folly
+  version: 2021.11.01
+  origversion: null
+  status: legacy
+  summary: An open-source C++ library developed and used at Facebook.
+  licenses:
+    - Apache-2.0
+- repo: xrepo
+  srcname: folly
+  visiblename: folly
+  version: 2022.02.14
   origversion: null
   status: legacy
   summary: An open-source C++ library developed and used at Facebook.
