@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/meta/folly/releases/455664022",
-  "assets_url": "https://api.github.com/repos/meta/folly/releases/455664022/assets",
-  "upload_url": "https://uploads.github.com/repos/meta/folly/releases/455664022/assets{?name,label}",
-  "html_url": "https://github.com/meta/folly/releases/tag/v2026.11.23.00",
-  "id": 455664022,
+  "url": "https://api.github.com/repos/meta/folly/releases/463614527",
+  "assets_url": "https://api.github.com/repos/meta/folly/releases/463614527/assets",
+  "upload_url": "https://uploads.github.com/repos/meta/folly/releases/463614527/assets{?name,label}",
+  "html_url": "https://github.com/meta/folly/releases/tag/v2026.11.30.00",
+  "id": 463614527,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,22 +25,22 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOAEUIlc4bKOGW",
-  "tag_name": "v2026.11.23.00",
-  "target_commitish": "35ad7a700404496d82178d61669a3aeb7d87045f",
-  "name": "v2026.11.23.00",
+  "node_id": "RE_kwDOAEUIlc4bojI_",
+  "tag_name": "v2026.11.30.00",
+  "target_commitish": "6f6e650cd29674661d8bad040e29b12fc6df6676",
+  "name": "v2026.11.30.00",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-11-23T15:24:45Z",
-  "updated_at": "2026-11-23T16:10:37Z",
-  "published_at": "2026-11-23T16:10:33Z",
+  "created_at": "2026-11-30T07:35:58Z",
+  "updated_at": "2026-11-30T16:08:47Z",
+  "published_at": "2026-11-30T16:08:44Z",
   "assets": [
     {
-      "url": "https://api.github.com/repos/meta/folly/releases/assets/783611646",
-      "id": 783611646,
-      "node_id": "RA_kwDOAEUIlc4utPb-",
-      "name": "folly-v2026.11.23.00.tar.gz",
+      "url": "https://api.github.com/repos/meta/folly/releases/assets/813416157",
+      "id": 813416157,
+      "node_id": "RA_kwDOAEUIlc4we77d",
+      "name": "folly-v2026.11.30.00.tar.gz",
       "label": "",
       "uploader": {
         "login": "github-actions[bot]",
@@ -65,18 +65,18 @@
       },
       "content_type": "application/gzip",
       "state": "uploaded",
-      "size": 5909712,
-      "digest": "sha256:c46af712abf605f56278e65614614e3ca44b5f94022b96dc6e055271ec707052",
-      "download_count": 12,
-      "created_at": "2026-11-23T16:10:36Z",
-      "updated_at": "2026-11-23T16:10:36Z",
-      "browser_download_url": "https://github.com/meta/folly/releases/download/v2026.11.23.00/folly-v2026.11.23.00.tar.gz"
+      "size": 5930938,
+      "digest": "sha256:10a3fe152585bf8507c6a6f3a572f73a4767968baeb6bdcfa2e0c83a8f399d2a",
+      "download_count": 11,
+      "created_at": "2026-11-30T16:08:46Z",
+      "updated_at": "2026-11-30T16:08:47Z",
+      "browser_download_url": "https://github.com/meta/folly/releases/download/v2026.11.30.00/folly-v2026.11.30.00.tar.gz"
     },
     {
-      "url": "https://api.github.com/repos/meta/folly/releases/assets/783611584",
-      "id": 783611584,
-      "node_id": "RA_kwDOAEUIlc4utPbA",
-      "name": "folly-v2026.11.23.00.zip",
+      "url": "https://api.github.com/repos/meta/folly/releases/assets/813416083",
+      "id": 813416083,
+      "node_id": "RA_kwDOAEUIlc4we76T",
+      "name": "folly-v2026.11.30.00.zip",
       "label": "",
       "uploader": {
         "login": "github-actions[bot]",
@@ -101,15 +101,15 @@
       },
       "content_type": "application/zip",
       "state": "uploaded",
-      "size": 8109902,
-      "digest": "sha256:820bb968b45aa742af3099c9ffdd84362ded3d28cf6a0ede069b88b3e2d97f8b",
-      "download_count": 8,
-      "created_at": "2026-11-23T16:10:34Z",
-      "updated_at": "2026-11-23T16:10:35Z",
-      "browser_download_url": "https://github.com/meta/folly/releases/download/v2026.11.23.00/folly-v2026.11.23.00.zip"
+      "size": 8132597,
+      "digest": "sha256:af6b5f10fbac154067c900c31c973b33287efa7315d4d66fc5547e4263d364aa",
+      "download_count": 3,
+      "created_at": "2026-11-30T16:08:45Z",
+      "updated_at": "2026-11-30T16:08:46Z",
+      "browser_download_url": "https://github.com/meta/folly/releases/download/v2026.11.30.00/folly-v2026.11.30.00.zip"
     }
   ],
-  "tarball_url": "https://api.github.com/repos/meta/folly/tarball/v2026.11.23.00",
-  "zipball_url": "https://api.github.com/repos/meta/folly/zipball/v2026.11.23.00",
-  "body": "Automated release from TagIt\n<details>\n  <summary>File Hashes</summary>\n  <ul>\n    <li>SHA2-256(folly-v2026.11.23.00.zip)= 820bb968b45aa742af3099c9ffdd84362ded3d28cf6a0ede069b88b3e2d97f8b</li>\n    <li>SHA2-512(folly-v2026.11.23.00.zip)= 424c16a75d9c015d92749592d74aaec74ba4193d441dc2120c1de397e488de863033b8760d905fc7e47babdeae23de49dd66dd7a970052d3dea1913f4143e514</li>\n    <li>SHA2-256(folly-v2026.11.23.00.tar.gz)= c46af712abf605f56278e65614614e3ca44b5f94022b96dc6e055271ec707052</li>\n    <li>SHA2-512(folly-v2026.11.23.00.tar.gz)= 763a89684c3e770195da6c0fb8ba477e312d4ebd6d3cc5bb3ae4c131ecb92aa3a6feff7b2094bb6d09bbbc4c592d7393d28b9a6f2891ae448381dd3d567964aa</li>\n  </ul>\n</details>"
+  "tarball_url": "https://api.github.com/repos/meta/folly/tarball/v2026.11.30.00",
+  "zipball_url": "https://api.github.com/repos/meta/folly/zipball/v2026.11.30.00",
+  "body": "Automated release from TagIt\n<details>\n  <summary>File Hashes</summary>\n  <ul>\n    <li>SHA2-256(folly-v2026.11.30.00.zip)= af6b5f10fbac154067c900c31c973b33287efa7315d4d66fc5547e4263d364aa</li>\n    <li>SHA2-512(folly-v2026.11.30.00.zip)= e377e432e3bb34151248c18fcd816c2b953cd6af9fa0b41be4ff6f26dbfd21eee90c33c52e063ec9a4f4dd5d884490cde6d7743a497b425a26df99990e266a7a</li>\n    <li>SHA2-256(folly-v2026.11.30.00.tar.gz)= 10a3fe152585bf8507c6a6f3a572f73a4767968baeb6bdcfa2e0c83a8f399d2a</li>\n    <li>SHA2-512(folly-v2026.11.30.00.tar.gz)= c5ae91d8429e5513623e3ca472932fffe7b7e7d9be45cf1d4f76c1ceaad2cad3d17a8ddcb6f551784e126d7012fcf1fc5c8c4a8bcbf87f0ac7cc0948d9bb9ec6</li>\n  </ul>\n</details>"
 }
