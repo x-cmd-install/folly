@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 6016594,
       "digest": "sha256:31ffba141e71d1810bee48a33e161e096693f00fe92cc63254f278de3c0005d6",
-      "download_count": 12,
+      "download_count": 14,
       "created_at": "2026-12-07T16:12:14Z",
       "updated_at": "2026-12-07T16:12:15Z",
       "browser_download_url": "https://github.com/meta/folly/releases/download/v2026.12.07.00/folly-v2026.12.07.00.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 8233266,
       "digest": "sha256:610a054a61a68ac3b22fefa925815fe430f623aa7136bcfb6a2ca160bf552080",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-07T16:12:13Z",
       "updated_at": "2026-12-07T16:12:13Z",
       "browser_download_url": "https://github.com/meta/folly/releases/download/v2026.12.07.00/folly-v2026.12.07.00.zip"
