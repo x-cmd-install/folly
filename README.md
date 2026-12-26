@@ -14,14 +14,14 @@ x install folly
 
 ## Code insight
 
-Total: **592,682** lines of code across **2690** files in the top 5 languages.
+Total: **592,704** lines of code across **2690** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Cpp | 367,223 | 52,223 | 60,626 | 1309 |
 | CHeader | 173,494 | 90,734 | 37,175 | 1118 |
 | Python | 24,192 | 2,418 | 3,770 | 91 |
-| CMake | 16,750 | 3,371 | 1,686 | 147 |
+| CMake | 16,772 | 3,371 | 1,686 | 147 |
 | Rust | 4,964 | 534 | 1,030 | 25 |
 
 ## OpenSSF Scorecard
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2026.12.14.00` (2026-12-14)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-25
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 30,593 · **Forks**: 5,892 · **Open issues**: 1,290 · **Contributors**: 1,012
+- **Stars**: 30,595 · **Forks**: 5,889 · **Open issues**: 1,290 · **Contributors**: 1,012
 
 ## Totals (cumulative)
 
-- **Releases**: 317 · **Merged PRs**: 17 · **Open PRs**: 59 · **Closed issues**: 1109 · **Open issues**: 181 · **Commits**: 19345
+- **Releases**: 317 · **Merged PRs**: 17 · **Open PRs**: 59 · **Closed issues**: 1109 · **Open issues**: 181 · **Commits**: 19346
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 3 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-26 | 5 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-26 | 9 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-28 | 21 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-30 | 46 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-04 | 96 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-26 | 3 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-27 | 4 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-27 | 9 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-29 | 21 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-31 | 46 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-05 | 96 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for folly lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:36:51Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:20:42Z._
